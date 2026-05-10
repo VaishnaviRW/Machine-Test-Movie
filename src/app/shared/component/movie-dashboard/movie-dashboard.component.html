@@ -1,0 +1,7 @@
+
+<h1 class="text-center">Task-Movie</h1>
+<div class="row mt-4">
+    <div class="col-4" *ngFor="let movie of moviesArr">
+        <app-movie-card [movieObj]="movie"></app-movie-card>
+    </div>
+</div>
